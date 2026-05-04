@@ -128,6 +128,7 @@ export default function LandingPage() {
       description="Visit Transformation Gym at Paharia, Sarang Talab today. Call us at +91 82992 24969 to book a session."
       buttons={[{ text: "Call Us Now", href: "tel:+918299224969" }]}
       background={{ variant: "plain" }}
+      useInvertedBackground={false}
     />
   </div>
 
