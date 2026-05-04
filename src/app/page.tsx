@@ -32,26 +32,11 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Home",
-          id: "hero",
-        },
-        {
-          name: "Facilities",
-          id: "features",
-        },
-        {
-          name: "About",
-          id: "about",
-        },
-        {
-          name: "Pricing",
-          id: "pricing",
-        },
-        {
-          name: "Contact",
-          id: "contact",
-        },
+        { name: "Home", id: "hero" },
+        { name: "Facilities", id: "features" },
+        { name: "About", id: "about" },
+        { name: "Pricing", id: "pricing" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="Transformation Gym"
     />
@@ -59,38 +44,10 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroOverlay
-      title="Unleash Your Full Potential"
-      description="Join Transformation Gym and Fitness Club in Paharia for state-of-the-art facilities, professional guidance, and a community that pushes you further."
-      buttons={[
-        {
-          text: "Join Now",
-          href: "#contact",
-        },
-      ]}
+      title="Transform Your Fitness Journey"
+      description="Transformation Gym and Fitness Club, located in Paharia, Sarang Talab, is your dedicated space for professional strength, cardio, and wellness training."
+      buttons={[{ text: "Get Started", href: "#contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/abstract-blur-gym-fitness-room-interior_74190-5886.jpg"
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/handsome-man-does-fitness-with-dumbbells-home-guy-keeps-fit-quarantine_549566-112.jpg",
-          alt: "Member 1",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/beautiful-young-curly-darkskinned-man-longsleeved-tshirt-smiles-gently-sits-yoga-mat-near-sea-cool-guy-holds-wireless-headphones_197531-28685.jpg",
-          alt: "Member 2",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/happily-smiling-young-handsome-sporty-man-wearing-headband-wristbands-stretching-out-hand-towards-camera-showing-thumb-up-isolated-white_141793-77359.jpg",
-          alt: "Member 3",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/fit-man-practicing-yoga_23-2151745708.jpg",
-          alt: "Member 4",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/happy-fitness-woman-running_171337-9022.jpg",
-          alt: "Member 5",
-        },
-      ]}
-      avatarText="Join our growing fitness community"
     />
   </div>
 
@@ -101,59 +58,30 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "1",
-          label: "Cardio",
-          title: "Endurance Training",
-          items: [
-            "Modern treadmills",
-            "Ellipticals",
-            "Stationary bikes",
-          ],
+          id: "cardio",          label: "Cardio",          title: "Cardio Zone",          items: ["High-quality treadmills", "Ellipticals", "Cycling machines"],
         },
         {
-          id: "2",
-          label: "Strength",
-          title: "Muscle Building",
-          items: [
-            "Free weights",
-            "Squat racks",
-            "Strength machines",
-          ],
+          id: "strength",          label: "Strength",          title: "Strength Training",          items: ["Free weights", "Squat racks", "Resistance machines"],
         },
         {
-          id: "3",
-          label: "Recovery",
-          title: "Steam Bath",
-          items: [
-            "Post-workout relaxation",
-            "Steam sauna",
-            "Wellness amenities",
-          ],
+          id: "steam",          label: "Recovery",          title: "Steam Bath",          items: ["Post-workout steam therapy", "Relaxation area"],
         },
       ]}
-      title="World Class Facilities"
-      description="Everything you need to reach your peak performance."
+      title="Premium Facilities"
+      description="Comprehensive training environment tailored for your fitness success."
     />
   </div>
 
   <div id="about" data-section="about">
       <MetricSplitMediaAbout
       useInvertedBackground={false}
-      title="Located in Paharia"
-      description="Conveniently located near Sarang Talab, Transformation Gym is your premier destination for fitness in the region."
+      title="About Transformation Gym"
+      description="Strategically located at Paharia, Sarang Talab, we combine world-class gym facilities with expert guidance to help you reach your peak performance. Experience a supportive community, clean environment, and top-tier equipment."
       metrics={[
-        {
-          value: "12+",
-          title: "Hours Daily",
-        },
-        {
-          value: "24/7",
-          title: "Passion",
-        },
+        { value: "5 AM", title: "Open From" },
+        { value: "10 PM", title: "Close At" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/set-weights-dumbbells-mat-fitness-center-sport-fitness-health_613910-20198.jpg"
-      mediaAnimation="slide-up"
-      metricsAnimation="slide-up"
     />
   </div>
 
@@ -164,42 +92,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "monthly",
-          tag: "Popular",
-          price: "₹800",
-          period: "/month",
-          description: "Standard access to gym facilities.",
-          button: {
-            text: "Get Started",
-            href: "#contact",
-          },
-          featuresTitle: "Included",
-          features: [
-            "Gym Access",
-            "Strength Equipments",
-            "Cardio Area",
-          ],
+          id: "standard",          tag: "Basic",          price: "₹800",          period: "/month",          description: "Daily access to essential gym equipment.",          button: { text: "Join Now", href: "#contact" },
+          featuresTitle: "Included",          features: ["Strength Machines", "Cardio Equipment"],
         },
         {
-          id: "premium",
-          tag: "Elite",
-          price: "₹1,200",
-          period: "/month",
-          description: "Full access including luxury amenities.",
-          button: {
-            text: "Upgrade",
-            href: "#contact",
-          },
-          featuresTitle: "Included",
-          features: [
-            "Full Gym Access",
-            "Steam Bath",
-            "All Amenities",
-          ],
+          id: "elite",          tag: "Elite",          price: "₹1,200",          period: "/month",          description: "Total access with full amenities.",          button: { text: "Upgrade", href: "#contact" },
+          featuresTitle: "Included",          features: ["All Equipment", "Steam Bath Facility", "Full Gym Access"],
         },
       ]}
-      title="Simple Pricing"
-      description="Flexible plans designed to fit your goals."
+      title="Membership Plans"
+      description="Transparent pricing designed for your fitness goals."
     />
   </div>
 
@@ -210,124 +112,30 @@ export default function LandingPage() {
       gridVariant="bento-grid"
       useInvertedBackground={false}
       metrics={[
-        {
-          id: "m1",
-          value: "5 AM",
-          title: "Opening Time",
-          description: "Start your morning right.",
-          icon: Clock,
-        },
-        {
-          id: "m2",
-          value: "10 PM",
-          title: "Closing Time",
-          description: "Evening training available.",
-          icon: Moon,
-        },
-        {
-          id: "m3",
-          value: "Mon-Sat",
-          title: "Operational",
-          description: "Excluding Sundays.",
-          icon: Calendar,
-        },
+        { id: "h1", value: "5 AM - 10 PM", title: "Operating Hours", description: "Available Mon-Sat.", icon: Clock },
+        { id: "h2", value: "+91 82992 24969", title: "Contact Us", description: "Available for inquiries.", icon: Calendar },
+        { id: "h3", value: "Paharia", title: "Our Location", description: "Sarang Talab, near Paharia.", icon: Moon },
       ]}
-      title="Gym Operating Hours"
-      description="Commitment to your health throughout the week."
-    />
-  </div>
-
-  <div id="testimonials" data-section="testimonials">
-      <TestimonialCardFifteen
-      useInvertedBackground={false}
-      testimonial="Transformation Gym changed my life. The facilities in Paharia are excellent and the team is so supportive."
-      rating={5}
-      author="Rahul Singh"
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/smiling-young-handsome-sporty-man-wearing-headband-wristbands-with-open-arms-isolated-white-space_141793-44920.jpg",
-          alt: "Member",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/portrait-sweaty-fitness-woman-smiling-leaning-knees-looking-satisfied-after-workout-athlete-running-track-with-pleased-face-white-background_176420-47086.jpg",
-          alt: "Member",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-man-holding-smartphone_23-2149049766.jpg",
-          alt: "Member",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/glamorous-woman-showing-thumb-up-black-blouse-looking-joyful_176474-40214.jpg",
-          alt: "Member",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/side-view-man-holding-elastic-band_23-2149596393.jpg",
-          alt: "Member",
-        },
-      ]}
-      ratingAnimation="slide-up"
-      avatarsAnimation="slide-up"
-    />
-  </div>
-
-  <div id="faq" data-section="faq">
-      <FaqSplitMedia
-      textboxLayout="default"
-      useInvertedBackground={false}
-      faqs={[
-        {
-          id: "q1",
-          title: "What are your timings?",
-          content: "We are open from 5 AM to 10 PM, Monday through Saturday.",
-        },
-        {
-          id: "q2",
-          title: "What facilities do you have?",
-          content: "We offer Cardio, Strength training machines, and a relaxing Steam Bath.",
-        },
-        {
-          id: "q3",
-          title: "How can I contact you?",
-          content: "You can reach us at +91 82992 24969.",
-        },
-      ]}
-      mediaAnimation="slide-up"
-      title="Common Questions"
-      description="Learn more about our gym policies."
-      faqsAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-couple-doing-crossfit-workout_23-2149080511.jpg"
+      title="Gym Essentials"
+      description="All the information you need at a glance."
     />
   </div>
 
   <div id="contact" data-section="contact">
       <ContactCTA
-      useInvertedBackground={false}
-      background={{
-        variant: "plain",
-      }}
       tag="Contact Us"
       title="Start Your Transformation"
-      description="Ready to get fit? Visit us today or give us a call to learn more."
-      buttons={[
-        {
-          text: "Call Now: +91 82992 24969",
-          href: "tel:+918299224969",
-        },
-      ]}
+      description="Visit Transformation Gym at Paharia, Sarang Talab today. Call us at +91 82992 24969 to book a session."
+      buttons={[{ text: "Call Us Now", href: "tel:+918299224969" }]}
+      background={{ variant: "plain" }}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoReveal
-      logoText="Transformation Gym & Fitness"
-      leftLink={{
-        text: "Paharia, Sarang Talab",
-        href: "#",
-      }}
-      rightLink={{
-        text: "Call Us: 82992 24969",
-        href: "tel:+918299224969",
-      }}
+      logoText="Transformation Gym"
+      leftLink={{ text: "Paharia, Sarang Talab", href: "#" }}
+      rightLink={{ text: "+91 82992 24969", href: "tel:+918299224969" }}
     />
   </div>
       </ReactLenis>
